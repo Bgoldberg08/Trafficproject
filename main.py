@@ -74,7 +74,7 @@ def traffic_summary(state: State) -> list[str]:
 
         description = name + ": " + cars + " cars"
         description = description + " / " + level
-        description = description + " amount of cycles: " + wait + " cycles"
+        description = description + " | amount of cycles: " + wait + " cycles"
         descriptions.append(description)
     return descriptions
 
