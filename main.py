@@ -82,7 +82,7 @@ def traffic_summary(state: State) -> list[str]:
 def index(state: State) -> Page:
     """homepage"""
     return Page(state, [
-        "given the traffic counts, the program analyzes congestions and simulatess more traffic.",
+        "given the traffic counts, the program analyzes congestions and simulates more traffic.",
         Button("Enter Traffic", "input_traffic"),
         Button("Simulation Setup", "simulation_setup"),
         Button("View summary", "simulation_results"),])
