@@ -224,7 +224,7 @@ def simulation_results(state: State) -> Page:
     if state.current_cycle < state.max_cycles:
         content.append(Button("Continue Simulation", "run_cycle"))
     content.append(
-        Button("New run from the current liness", "simulation_setup"))
+        Button("New run from the current lines", "simulation_setup"))
     content.append(Button("Reset Traffic", "reset_simulation"))
     content.append(Button("Home", "index"))
     return Page(state, content)
