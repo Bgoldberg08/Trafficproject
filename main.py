@@ -133,7 +133,7 @@ def analyze_traffic(
         "Busiest direction(s): " + state.busiest_direction,
         recommendation,
         "The simulation gives every direction the same passing capacity.",
-        "the amount of cars passing is"
+        "the amount of cars passing is "
         + str(state.cars_passing)
         + " cars pass per direction each cycle."]
     for description in traffic_summary(state):
